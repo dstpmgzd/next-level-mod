@@ -1,0 +1,26 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "YOURNICK.first-mod",
+	"name": "My First Mod",
+	"version": "v1.0.0",
+	"developer": "YOURNICK",
+	"description": "Filter presets and a next level button",
+	"settings": {
+		"next-level-key": {
+			"type": "keybind",
+			"name": "Next level key",
+			"description": "Press this key on the level complete screen to do the same as the Next Level button.",
+			"default": "N",
+			"category": "gameplay"
+		},
+		"like-level": {
+			"type": "bool",
+			"name": "Like the level",
+			"description": "Like the level you just beat when you use the Next Level button.",
+			"default": true
+		}
+	}
+}

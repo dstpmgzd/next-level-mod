@@ -3,11 +3,11 @@
 	"gd": {
 		"win": "2.2091"
 	},
-	"id": "YOURNICK.first-mod",
-	"name": "My First Mod",
+	"id": "YOURNICK.next-level",
+	"name": "Next Level Button",
 	"version": "v1.0.0",
 	"developer": "YOURNICK",
-	"description": "Filter presets and a next level button",
+	"description": "Adds a next level button to the level complete screen",
 	"settings": {
 		"next-level-key": {
 			"type": "keybind",
